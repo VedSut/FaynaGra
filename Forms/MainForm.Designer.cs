@@ -66,7 +66,7 @@
             panel3.Size = new Size(493, 561);
             panel3.TabIndex = 5;
             // 
-            // Form1
+            // MainForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -75,7 +75,7 @@
             Controls.Add(panel2);
             Controls.Add(panel1);
             Controls.Add(panel5);
-            Name = "Form1";
+            Name = "MainForm";
             Text = "Fayna Gra";
             Load += Form1_Load;
             ResumeLayout(false);

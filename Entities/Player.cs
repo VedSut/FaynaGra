@@ -23,7 +23,7 @@ namespace Project.Entities
         {
             this.Name = name;
             this.Level = level;
-            this.LevelCup = 0;
+            this.LevelCup = 100;
             this.Experience = 0;
             this.Strength = 0;
             this.Endurance = 0;
